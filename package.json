@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "16.0.1",
+    "next": "16.0.10",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "zod": "3.23.8",
